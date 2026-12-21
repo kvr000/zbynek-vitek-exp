@@ -150,6 +150,8 @@ elif playerChoice == "5":
     square()
 
 else:hideturtle()
+print("The poor turtle is tired ")
+print("Turtle: leave me alone.")
 
 turtle.onscreenclick(lambda x, y: sys.exit(0), 1)
 turtle.mainloop()

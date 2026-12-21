@@ -77,6 +77,8 @@ def start_game():
     caterpillar_length = 3
     caterpillar.shapesize(1, caterpillar_length, 1)
     caterpillar.showturtle()
+
+
     display_score(score)
     place_leaf()
 
